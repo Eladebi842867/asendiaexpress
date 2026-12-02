@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173b70">
+<title>Asentiia Express | Parcel Tracking Demo</title>
+<style>
+:root{font-family:Arial,Helvetica,sans-serif;color:#172337;background:#f3f6fa}
+*{box-sizing:border-box}body{margin:0}.wrap{max-width:720px;margin:auto;padding:22px 16px 40px}
+header{display:flex;align-items:center;gap:12px;margin:4px 0 20px}.logo{background:#1d4f91;color:white;border-radius:12px;padding:12px;font-size:25px}
+.brand{font-weight:800;letter-spacing:.7px;font-size:20px}.sub{font-size:11px;color:#68778b;letter-spacing:1px;margin-top:4px}
+.demo{background:#fff4d9;border:1px solid #e9ca79;color:#684c0b;border-radius:10px;padding:10px 12px;font-size:12px;line-height:1.45;margin-bottom:15px}
+.hero{background:#183e73;color:white;border-radius:16px;padding:22px}.eyebrow{font-size:11px;letter-spacing:1.5px;opacity:.8}.hero h1{font-size:26px;margin:8px 0}.hero p{font-size:14px;opacity:.85;line-height:1.5}
+.search{display:flex;gap:8px;margin-top:17px}.search input{min-width:0;flex:1;padding:13px;border:0;border-radius:8px;font-size:15px}.search button{border:0;border-radius:8px;background:#e9b34b;color:#172337;font-weight:bold;padding:0 16px}
+.card{background:white;border:1px solid #e1e7ef;border-radius:14px;padding:17px;margin-top:15px;box-shadow:0 3px 12px #102b4a08}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.muted{color:#718096}.small{font-size:12px}.pill{background:#e5f5ec;color:#167448;border-radius:30px;padding:6px 10px;font-size:11px;font-weight:bold}
+h2{font-size:19px;margin:12px 0 7px}.progress{height:8px;background:#e9eef4;border-radius:20px;overflow:hidden;margin-top:17px}.bar{height:100%;width:60%;background:#198653}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}.label{font-size:10px;color:#718096;letter-spacing:.8px}.value{font-weight:700;font-size:14px;margin-top:6px;overflow-wrap:anywhere}
+.timeline{margin-top:18px}.step{display:flex;gap:13px;position:relative;padding-bottom:22px}.step:last-child{padding-bottom:0}.dot{z-index:1;width:23px;height:23px;flex:none;border-radius:50%;display:grid;place-items:center;background:#198653;color:white;font-size:12px;font-weight:bold}.pending .dot{background:#f1f4f7;border:1px solid #d7dfe8;color:#778397}.connector{position:absolute;left:11px;top:23px;bottom:0;width:1px;background:#dce4ec}.step:last-child .connector{display:none}.step-title{font-size:14px;font-weight:700}.step-desc{font-size:12px;color:#718096;line-height:1.5;margin-top:4px}
+footer{text-align:center;color:#718096;font-size:11px;line-height:1.5;margin-top:20px}
+@media(max-width:420px){.wrap{padding:16px 12px 30px}.hero{padding:18px}.hero h1{font-size:23px}.search button{padding:0 12px}.card{padding:15px}}
+</style>
+</head>
+<body><main class="wrap">
+<header><div class="logo">📦</div><div><div class="brand">NEXORA EXPRESS</div><div class="sub">PARCEL TRACKING DEMO</div></div></header>
+<div class="demo"><strong>FICTIONAL DEMO:</strong> This page is a made-up tracking simulation for entertainment. Nexora Express is not a real carrier, and no parcel is being shipped or tracked.</div>
+<section class="hero"><div class="eyebrow">SHIPMENT LOOKUP</div><h1>Track your shipment</h1><p>Enter the sample reference below to view this fictional shipment demonstration.</p>
+<div class="search"><input id="tracking" value="NXR-8274916503" aria-label="Demo tracking reference"><button id="track">Track</button></div><div id="message" class="small" style="margin-top:9px;opacity:.8" aria-live="polite">Sample demonstration record loaded.</div></section>
+<section class="card">
+<div class="row"><span class="label">CURRENT DEMO STATUS</span><span class="pill">IN TRANSIT · DEMO</span></div>
+<h2 id="status">Your parcel is in transit</h2><div class="muted small">This is a simulated status, not a live carrier update.</div>
+<div class="stats"><div><div class="label">ESTIMATED DELIVERY</div><div class="value">December 3, 2026</div></div><div><div class="label">TRACKING REFERENCE</div><div class="value" id="shown">NXR-8274916503</div></div></div>
+<div class="progress"><div class="bar"></div></div><div class="row small muted" style="margin-top:7px"><span>Demo progress</span><strong>60%</strong></div>
+</section>
+<section class="card"><h2 style="margin-top:0">Shipment journey</h2><div class="timeline">
+<div class="step"><div class="connector"></div><div class="dot">✓</div><div><div class="step-title">Shipment created</div><div class="step-desc">A sample shipment record has been created.</div></div></div>
+<div class="step"><div class="connector"></div><div class="dot">✓</div><div><div class="step-title">Package picked up</div><div class="step-desc">Marked as collected in this fictional demonstration.</div></div></div>
+<div class="step"><div class="connector"></div><div class="dot">✓</div><div><div class="step-title">In transit</div><div class="step-desc">Sample status: moving through a simulated logistics network.</div></div></div>
+<div class="step pending"><div class="connector"></div><div class="dot">4</div><div><div class="step-title">Arrived at destination hub</div><div class="step-desc">Pending in this demonstration.</div></div></div>
+<div class="step pending"><div class="connector"></div><div class="dot">5</div><div><div class="step-title">Out for delivery</div><div class="step-desc">Pending in this demonstration.</div></div></div>
+<div class="step pending"><div class="dot">6</div><div><div class="step-title">Delivered</div><div class="step-desc">Pending in this demonstration.</div></div></div>
+</div></section>
+<section class="card"><h2 style="margin-top:0">Sample parcel details</h2><div class="stats">
+<div><div class="label">ORIGIN</div><div class="value">West Virginia, USA</div></div>
+<div><div class="label">DESTINATION</div><div class="value">Servientrega, Plaza La Garzota, beside Supermaxi, Guayaquil, Ecuador</div></div>
+<div><div class="label">PARCEL WEIGHT</div><div class="value">2.4 kg (sample)</div></div>
+<div><div class="label">SERVICE</div><div class="value">Express Parcel (sample)</div></div>
+</div></section>
+<footer>FICTIONAL TRACKING DEMONSTRATION · NOT A REAL SHIPPING COMPANY<br>No actual shipment, courier scan, or delivery confirmation exists.</footer>
+</main>
+<script>
+const input=document.getElementById('tracking');
+document.getElementById('track').addEventListener('click',()=>{
+ const value=input.value.trim();
+ document.getElementById('message').textContent=value
+ ? 'Contact us tgrough the email'
+ : 'dataprotectionasentia@gmail.com';
+ document.getElementById('shown').textContent=value||'—';
+});
+input.addEventListener('keydown',e=>{if(e.key==='Enter')document.getElementById('track').click()});
+</script></body></html>
